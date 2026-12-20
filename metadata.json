@@ -1,0 +1,6 @@
+{
+  "name": "Ice Man: Frost Dash",
+  "description": "Fast-paced winter arcade ice runner with smooth drift physics, freeze attacks, character unlocks, and upgradeable frost powers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
